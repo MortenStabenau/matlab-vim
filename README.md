@@ -24,11 +24,16 @@ Plug 'MortenStabenau/matlab-vim'
 And then run `:PlugInstall`.
 
 ## Basic usage
-- Open any MATLAB file with vim inside of tmux. A MATLAB console will
-  automatically open inside a hidden tmux split.
+- Open any MATLAB file with vim inside of tmux. A MATLAB console will automatically open inside a hidden tmux split.
 - Run `:MatlabRun` to execute the file
 - Run `:MatlabBreakpoint` to set a breakpoint in the current line
 - Run `:MatlabDoc` to open the help for the function below your cursor
+
+## Working directory
+By default, matlab.vim will switch the working directory to your projects root directory (the first git repository it
+finds in the parent directories of your current working directory). If there is a `matlab` directory in the projects it
+will switch to it. Any `startup.m` file will get executed. This behaviour can be disabled using the
+`g:matlab_cd_projectroot` option.
 
 ## Options
 - Change the MATLAB executable
